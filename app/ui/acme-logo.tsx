@@ -1,5 +1,4 @@
 import { GlobeAltIcon } from '@heroicons/react/24/outline';
-import { Inter } from 'next/font/google';
 
 export default function AcmeLogo() {
   return (
